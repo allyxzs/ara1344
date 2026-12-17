@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" role="img" aria-label="ARA 1344">
+<defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fdba74"/><stop offset="1" stop-color="#f97316"/></linearGradient></defs>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="#17110b"/>
+<rect x="8" y="8" width="224" height="224" rx="52" fill="none" stroke="url(#g)" stroke-width="4"/>
+<g stroke="#431407" stroke-width="4">
+<rect x="38" y="34" width="76" height="57" rx="6" fill="#ffedd5"/>
+<rect x="126" y="34" width="76" height="57" rx="6" fill="#fdba74"/>
+<rect x="38" y="103" width="76" height="57" rx="6" fill="#fb923c"/>
+<rect x="126" y="103" width="76" height="57" rx="6" fill="#fff7ed"/>
+</g>
+<circle cx="76" cy="58" r="13" fill="none" stroke="#9a3412" stroke-width="4"/>
+<path d="M42 84 L72 62 L92 78 L110 66" fill="none" stroke="#9a3412" stroke-width="4"/>
+<path d="M134 84 L160 52 L182 72 L198 58" fill="none" stroke="#431407" stroke-width="4"/>
+<circle cx="172" cy="124" r="12" fill="#f97316"/>
+<path d="M44 150 L76 122 L98 142 L110 132" fill="none" stroke="#431407" stroke-width="4"/>
+<text x="120" y="205" text-anchor="middle" font-family="monospace" font-size="30" font-weight="700" fill="#ffedd5">ARA 1344</text>
+</svg>

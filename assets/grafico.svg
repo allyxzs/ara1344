@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 460" role="img" aria-label="Demo budget breakdown">
+<rect width="880" height="460" fill="#17110b"/><text x="40" y="46" font-family="monospace" font-size="23" font-weight="700" fill="#fff7ed">ARA 1344 — Demo budget by category (%)</text>
+<text x="40" y="74" font-family="monospace" font-size="14" fill="#fdba74">noir · golden · 15 shots · feasibility 82/100</text>
+<text x="40" y="122" font-family="monospace" font-size="15" fill="#ffedd5">Cast</text><rect x="230" y="100" width="258.0" height="32" rx="9" fill="#fdba74"/><text x="500.0" y="122" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">18.0% · 3240</text>
+<text x="40" y="178" font-family="monospace" font-size="15" fill="#ffedd5">Crew</text><rect x="230" y="156" width="430.0" height="32" rx="9" fill="#fb923c"/><text x="672.0" y="178" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">30.0% · 5400</text>
+<text x="40" y="234" font-family="monospace" font-size="15" fill="#ffedd5">Locations</text><rect x="230" y="212" width="129.0" height="32" rx="9" fill="#f97316"/><text x="371.0" y="234" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">9.0% · 1620</text>
+<text x="40" y="290" font-family="monospace" font-size="15" fill="#ffedd5">Props & costume</text><rect x="230" y="268" width="329.7" height="32" rx="9" fill="#ea580c"/><text x="571.7" y="290" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">23.0% · 4140</text>
+<text x="40" y="346" font-family="monospace" font-size="15" fill="#ffedd5">Stock & post</text><rect x="230" y="324" width="114.7" height="32" rx="9" fill="#ffedd5"/><text x="356.7" y="346" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">8.0% · 1440</text>
+<text x="40" y="402" font-family="monospace" font-size="15" fill="#ffedd5">Contingency</text><rect x="230" y="380" width="172.0" height="32" rx="9" fill="#c2410c"/><text x="414.0" y="402" font-family="monospace" font-size="15" font-weight="700" fill="#ffffff">12.0% · 2160</text>
+</svg>
