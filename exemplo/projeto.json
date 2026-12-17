@@ -1,0 +1,8 @@
+{
+  "genre": "noir",
+  "era": "golden",
+  "restrictions": ["one_room", "black_white", "small_cast"],
+  "budget": 18000,
+  "days": 6,
+  "lang": "en"
+}
